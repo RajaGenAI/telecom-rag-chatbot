@@ -1,0 +1,9 @@
+langchain==0.1.0
+langchain-openai
+langchain-community
+azure-search-documents
+openai
+joblib
+pickle-mixin
+azure-identity
+mlflow

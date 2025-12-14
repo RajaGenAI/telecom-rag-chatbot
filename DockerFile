@@ -1,0 +1,7 @@
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+COPY . .
+ENV AZUREML_MODEL_DIR=/app/model
+CMD ["python", "score.py"]
